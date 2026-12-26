@@ -1,10 +1,10 @@
-# CLAUDE.md — HighExceL
+# AGENTS.md — HighExceL
 
 Репозиторий-профиль GitHub: его README показывается на странице
 [github.com/HighExceL](https://github.com/HighExceL). Кода здесь нет — только
 README и картинки к нему. Отвечай и пиши по-русски.
 
-Общие правила сети — в [../CLAUDE.md](../CLAUDE.md) и
+Общие правила сети — в [../AGENTS.md](../AGENTS.md) и
 [../CONVENTIONS.md](../CONVENTIONS.md).
 
 ## Что это
